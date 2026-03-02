@@ -65,7 +65,6 @@ function App() {
   return (
   <div className="container">
 
-    {/* 🔥 HEADER */}
     <div className="hero">
       {randomBook && (
         <div className="hero-card">
@@ -78,7 +77,6 @@ function App() {
       )}
     </div>
 
-    {/* 🔥 BEST SELLER */}
     <div className="section">
       <h2>Best Seller</h2>
 
